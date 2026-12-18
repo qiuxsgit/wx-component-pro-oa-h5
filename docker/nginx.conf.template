@@ -1,0 +1,18 @@
+server {
+    listen 80;
+    root /usr/share/nginx/html;
+    # 回跳参数不得进入访问日志或文件匹配错误日志。
+    location = /h5/oauth/callback {
+        access_log off;
+        error_log /dev/null crit;
+        add_header Cache-Control "no-store" always;
+        add_header Referrer-Policy "no-referrer" always;
+        try_files /h5/oauth/callback/index.html =404;
+    }
+    location /assets/ {
+        try_files $uri =404;
+    }
+    location / {
+        return 404;
+    }
+}
