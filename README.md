@@ -23,3 +23,7 @@ pnpm build
 ```
 
 生产入口由 `docker/nginx.conf.template` 提供；统一域名同源反代和日志约定见工作区 `docs/oa-deployment.md`。开发约定见 [CLAUDE.md](CLAUDE.md)。
+
+## 许可证
+
+[AGPL-3.0-only](LICENSE)
