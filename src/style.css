@@ -2,3 +2,18 @@ body { margin: 0; background: #f6f7f8; color: #202124; font: 16px/1.6 -apple-sys
 main { margin: 0 auto; max-width: 38ch; padding: calc(32px + env(safe-area-inset-top, 0px)) max(20px, env(safe-area-inset-right, 0px)) calc(24px + env(safe-area-inset-bottom, 0px)) max(20px, env(safe-area-inset-left, 0px)); }
 h1 { margin: 0 0 12px; font-size: 22px; }
 p { margin: 0; }
+
+#wechat-upgrade {
+  min-height: 100vh;
+  background: #fff;
+  color: #191919;
+  text-align: center;
+}
+.upgrade {
+  padding: 18vh 24px 32px;
+  padding-top: calc(18vh + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(32px + env(safe-area-inset-bottom, 0px));
+}
+.upgrade svg { display: block; margin: 0 auto 28px; }
+.upgrade h1 { font-size: 22px; font-weight: 600; margin-bottom: 8px; }
+.upgrade p { color: #666; }

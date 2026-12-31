@@ -5,4 +5,4 @@
 - 仅在业务需要时发起网页授权。回跳后恢复原业务页面，取消、过期或失败时说明原因并提供重试或返回入口。刷新或返回时避免重复提交和循环跳转。
 - 微信用户网页授权与工作台成员登录分开处理。页面不依赖运营人员会话，不建立独立用户管理体系。需要识别用户时以服务端核验结果为准。
 - 由后端校验授权状态和返回目标、兑换授权码并保管微信令牌。前端不得持有 AppSecret 或服务间的 `accessKey`、`accessSecret`。授权码和令牌不得写入日志、埋点或本地存储。
-- Node 24 / pnpm；执行 `pnpm typecheck`、`pnpm lint`、`pnpm test`、`pnpm build`。固定入口 `/h5/oauth/callback`。
+- Node 24 / pnpm；执行 `pnpm typecheck`、`pnpm lint`、`pnpm test`、`pnpm build`。授权域提供 `/oauth/callback`，公众号 H5 域提供 `/wechat-upgrade`。
